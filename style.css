@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    background-color:  #663399;
+}
+main{
+    
+    position: relative;
+   
+   
+}
+.card1{
+    width: 70px;
+    height: 225px;
+    background-color: rgb(129, 90, 143);
+    position: absolute;
+    z-index: 10;
+    border-radius: 8px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+  animation: card1 5s ease infinite alternate;
+  transform-origin: bottom;
+}
+.card2{
+    width: 70px;
+    height: 225px;
+    position: absolute;
+    background-color: rgb(103, 48, 236);
+    z-index: 20;
+    border-radius: 8px;
+  top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+  animation: card2 5s ease infinite alternate;
+  transform-origin: bottom;
+}
+.card3{
+    width: 70px;
+    height: 225px;
+    position: absolute;
+    background-color: rgb(158, 215, 99);
+    z-index: 30;
+    border-radius: 8px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    animation: card3 5s ease infinite alternate;
+    transform-origin: bottom;
+  }
+    
+.card4{
+    width: 70px;
+    height: 225px;
+    position: absolute;
+    background-color: rgb(251, 212, 0);
+    z-index: 40;
+    border-radius: 8px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+  animation: card4 5s ease infinite alternate;
+  transform-origin: bottom;
+}
+.card5{
+    width: 70px;
+    height: 225px;
+    position: absolute;
+    background-color: rgb(255, 144, 0);
+    z-index: 50;
+    border-radius: 8px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+  animation: card5 5s ease infinite alternate;
+  transform-origin: bottom;
+}
+
+.card6{
+      width: 70px;
+    height: 225px;
+    position: absolute;
+    background-color: rgb(247, 63, 82);
+    z-index: 60;
+    border-radius: 8px;
+  top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+  animation: card6 5s ease infinite alternate;
+  transform-origin: bottom;
+}
+@keyframes card1{
+    0%{
+transform: rotate(0deg);
+    }
+    50%{
+transform: rotate(-65deg);
+    }
+    100%{
+transform: rotate(0deg);
+    }
+}
+@keyframes card2{
+    0%{
+transform: rotate(0deg);
+    }
+    50%{
+transform: rotate(-40deg);
+    }
+    100%{
+transform: rotate(0deg);
+    }
+}
+@keyframes card3{
+    0%{
+transform: rotate(0deg);
+    }
+    50%{
+transform: rotate(-15deg);
+    }
+    100%{
+transform: rotate(0deg);
+    }
+}
+@keyframes card4{
+    0%{
+transform: rotate(0deg);
+    }
+    50%{
+transform: rotate(15deg);
+    }
+    100%{
+transform: rotate(0deg);
+    }
+}
+@keyframes card5{
+    0%{
+transform: rotate(0deg);
+    }
+    50%{
+transform: rotate(40deg);
+    }
+    100%{
+transform: rotate(0deg);
+    }
+}
+@keyframes card6{
+    0%{
+transform: rotate(0deg);
+    }
+    50%{
+transform: rotate(65deg);
+    }
+    100%{
+transform: rotate(0deg);
+    }
+}
